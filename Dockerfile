@@ -1,5 +1,5 @@
-# Use official Java image
-FROM openjdk:17-jdk-slim
+# Use actively maintained official Java 17 JRE image
+FROM eclipse-temurin:17-jre-jammy
 
 # Set working dir
 WORKDIR /app
